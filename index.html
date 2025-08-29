@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esports Ticket Hub</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <h1>Esports Ticket Hub</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" onclick="showSection('home')">Home</a></li>
+                    <li><a href="#" onclick="showSection('events')">Events</a></li>
+                    <li><a href="#" onclick="showSection('tickets')">My Tickets</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h2>The Ultimate Esports Events Experience</h2>
+            <p>Get tickets to the biggest esports tournaments worldwide. Witness the best players compete live in thrilling matches.</p>
+            <button onclick="showSection('events')">Browse Events</button>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events-section container" id="events-section">
+        <h2 class="section-title">Upcoming Esports Events</h2>
+        
+        <div class="search-filter">
+            <!-- <div class="search-box">
+                <input type="text" id="event-search" placeholder="Search events...">
+            </div> -->
+            <div class="filter-box">
+                <select id="event-filter">
+                    <option value="all">All Events</option>
+                    <option value="lol">League of Legends</option>
+                    <option value="dota">DOTA 2</option>
+                    <option value="csgo">CS:GO</option>
+                    <option value="valorant">Valorant</option>
+                    <option value="free">Free Events</option>
+                    <option value="paid">Paid Events</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="events-grid" id="events-grid">
+            <!-- Events will be populated by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Event Detail Section -->
+    <section class="event-detail-section container" id="event-detail-section">
+        <button onclick="showSection('events')" style="margin-bottom: 20px;">← Back to Events</button>
+        
+        <div class="event-detail-content">
+            <div class="event-detail-image">
+                <img src="https://placehold.co/800x450" alt="Valorant Champions Tour Finals stage setup with dramatic lighting" id="detail-event-image">
+            </div>
+            
+            <div class="event-detail-info">
+                <h1 class="event-detail-title" id="detail-event-title"></h1>
+                
+                <div class="event-meta">
+                    <div class="event-meta-item">
+                        <i>📅</i>
+                        <span id="detail-event-date"></span>
+                    </div>
+                    <div class="event-meta-item">
+                        <i>📍</i>
+                        <span id="detail-event-location"></span>
+                    </div>
+                    <div class="event-meta-item">
+                        <i>🎮</i>
+                        <span id="detail-event-game"></span>
+                    </div>
+                </div>
+                
+                <div class="event-description" id="detail-event-description">
+                    <!-- Description will be populated by JavaScript -->
+                </div>
+                
+                <div class="ticket-selection">
+                    <h3>Tickets</h3>
+                    <div id="ticket-types">
+                        <!-- Ticket types will be populated by JavaScript -->
+                    </div>
+                    
+                    <div class="checkout-section">
+                        <h3>Order Summary</h3>
+                        <div id="order-summary">
+                            <!-- Order summary will be populated by JavaScript -->
+                        </div>
+                        <div class="checkout-total">
+                            Total: <span id="order-total">$0.00</span>
+                        </div>
+                        <button onclick="proceedToCheckout()" style="width: 100%; margin-top: 15px;">Proceed to Checkout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tickets Section -->
+    <section class="tickets-section container" id="tickets-section">
+        <h2 class="section-title">My Tickets</h2>
+        
+        <div id="tickets-list">
+            <!-- Tickets will be populated by JavaScript -->
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-column">
+                <h3>About Us</h3>
+                <p>Esports Ticket Hub is the premier platform for esports event tickets. We partner with major tournament organizers to bring you the best seats.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#" onclick="showSection('home')">Home</a></li>
+                    <li><a href="#" onclick="showSection('events')">Events</a></li>
+                    <li><a href="#" onclick="showSection('tickets')">My Tickets</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <ul>
+                    <li>Email: support@esportsticket.com</li>
+                    <li>Phone: +1 (555) 123-4567</li>
+                    <li>Address: 123 Gaming Street, Esports City</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2023 Esports Ticket Hub. All rights reserved.</p>
+        </div>
+    </footer>
+<script src="assets/script.js"></script>
+</body>
+</html>
